@@ -75,10 +75,4 @@ A **server** is a device or program that provides a service.
 
 A single computer can act as a client in one situation and a server in another.
 
-## 6. Check your understanding
 
-1. Why is data divided into smaller units?
-2. What is a packet?
-3. What does a router do with packets?
-4. What is encapsulation?
-5. What is the difference between a client and a server?

@@ -120,9 +120,4 @@ A tree topology uses a hierarchy of connected devices, often with a central root
 | Mesh | Multiple paths | More path choices and connections |
 | Tree | Hierarchical branches | Organized in layers |
 
-## 7. Check your understanding
 
-1. Which topology uses a central switch?
-2. Which topology provides multiple possible paths?
-3. What is the difference between physical and logical topology?
-4. Why is star topology common in modern LANs?

@@ -48,10 +48,3 @@ A connection can have high bandwidth and still have noticeable delay.
 
 Do not assume that a MAC address always stays unchanged or that every network technology uses MAC addressing in exactly the same way.
 
-## Check your understanding
-
-1. What does ISP stand for?
-2. What is the purpose of DNS?
-3. What is the difference between bandwidth and throughput?
-4. What does DHCP help a device obtain?
-5. What is the difference between an IP address and a MAC address?

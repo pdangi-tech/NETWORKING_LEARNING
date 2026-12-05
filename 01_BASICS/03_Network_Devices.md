@@ -78,10 +78,3 @@ This is a conceptual diagram. A home gateway may combine several of these functi
 | NIC | Gives a device a network connection |
 | Firewall | Applies traffic security rules |
 
-## 10. Check your understanding
-
-1. What is the main job of a router?
-2. How is a switch different from a hub?
-3. What does an access point provide?
-4. What is a NIC?
-5. What does a firewall do?
